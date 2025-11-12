@@ -36,18 +36,3 @@ Feel free to say hi!
 **Line ID:** heaterson  
 **Instagram:** [@yangaimodneehkh](https://instagram.com/yangaimodneehkh)  
 **Supercell ID:** Heaterson  
-
----
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Huawei_standard_logo.svg/512px-Huawei_standard_logo.svg.png" alt="Huawei" height="50"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Xiaomi_logo_%282021-%29.svg/512px-Xiaomi_logo_%282021-%29.svg.png" alt="Xiaomi" height="50"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/BYD_Auto_logo.svg/512px-BYD_Auto_logo.svg.png" alt="BYD" height="50"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Xpeng_Motors_logo.svg/512px-Xpeng_Motors_logo.svg.png" alt="Xpeng" height="50"/>
-</p>
-
-
-![thankyou](https://media.giphy.com/media/26gslU06jLQ1ib8mY/giphy.gif)
